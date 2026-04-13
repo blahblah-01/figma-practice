@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pond Life Pottery - Spring Collection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="animated-water"></div>
+        </div>
+
+        <!-- Lily Pads -->
+        <div class="lily-pad" style="left: 15%; top: 60%; width: 100px; height: 100px;" data-delay="0.2"></div>
+        <div class="lily-pad" style="left: 75%; top: 40%; width: 80px; height: 80px;" data-delay="0.4"></div>
+        <div class="lily-pad" style="left: 45%; top: 70%; width: 90px; height: 90px;" data-delay="0.6"></div>
+        <div class="lily-pad" style="left: 85%; top: 75%; width: 70px; height: 70px;" data-delay="0.8"></div>
+
+        <!-- Water Ripples -->
+        <div class="water-ripple" style="left: 20%; top: 30%;" data-delay="1"></div>
+        <div class="water-ripple" style="left: 70%; top: 60%;" data-delay="2.5"></div>
+        <div class="water-ripple" style="left: 40%; top: 45%;" data-delay="4"></div>
+
+        <!-- Navigation -->
+        <nav class="hero-nav fade-in">
+            <div class="brand">Spring Pottery</div>
+            <button class="btn-primary">Shop</button>
+        </nav>
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title slide-up">
+                    Pond<br>Life<br>Pottery
+                </h1>
+                <p class="hero-description fade-in" style="animation-delay: 0.6s;">
+                    Handcrafted ceramics inspired by the organic beauty of spring waters
+                </p>
+                <button class="btn-cta fade-in" style="animation-delay: 0.9s;">
+                    Explore Collection
+                </button>
+            </div>
+            <div class="hero-accent"></div>
+        </div>
+
+        <!-- Animated Creatures -->
+        <div class="frog" style="left: 18%; top: 55%;" data-delay="1.2"></div>
+        <div class="frog" style="left: 78%; top: 72%;" data-delay="1.8"></div>
+        <div class="goldfish" style="left: 25%; top: 35%;" data-delay="1" data-direction="1"></div>
+        <div class="goldfish flip" style="left: 65%; top: 50%;" data-delay="1.5" data-direction="-1"></div>
+        <div class="goldfish" style="left: 50%; top: 65%;" data-delay="2" data-direction="1"></div>
+        <div class="dragonfly" style="left: 10%; top: 20%;" data-delay="1.3"></div>
+        <div class="dragonfly" style="left: 82%; top: 15%;" data-delay="1.7"></div>
+        <div class="dragonfly" style="left: 35%; top: 25%;" data-delay="2.2"></div>
+        <div class="pottery-vase vase-type-1" style="left: 88%; top: 35%;" data-delay="0.8"></div>
+        <div class="pottery-vase vase-type-2" style="left: 8%; top: 40%;" data-delay="1.4"></div>
+        <div class="pottery-vase vase-type-3" style="left: 92%; top: 65%;" data-delay="2.1"></div>
+
+        <!-- Organic Shapes -->
+        <div class="organic-shape shape-1"></div>
+        <div class="organic-shape shape-2"></div>
+    </section>
+
+    <!-- Featured Pottery Section -->
+    <section class="featured-pottery" id="featured">
+        <div class="section-header">
+            <div class="header-accent">
+                <div class="accent-line"></div>
+                <span class="accent-text">Featured</span>
+            </div>
+            <h2 class="section-title">
+                Spring<br>Collection
+            </h2>
+        </div>
+
+        <div class="pottery-grid">
+            <div class="pottery-card" data-index="0">
+                <div class="pottery-image">
+                    <img src="https://images.unsplash.com/photo-1629380321696-99d97eaa492a?w=800" alt="Ripple Bowl">
+                    <div class="price-tag">$68</div>
+                    <div class="ripple-effect"></div>
+                    <div class="hover-creature creature-frog"></div>
+                </div>
+                <div class="pottery-info">
+                    <h3>Ripple Bowl</h3>
+                    <div class="arrow-icon">→</div>
+                </div>
+            </div>
+
+            <div class="pottery-card" data-index="1">
+                <div class="pottery-image">
+                    <img src="https://images.unsplash.com/photo-1629380321590-3b3f75d66dec?w=800" alt="Spring Vase">
+                    <div class="price-tag">$52</div>
+                    <div class="ripple-effect"></div>
+                    <div class="hover-creature creature-goldfish"></div>
+                </div>
+                <div class="pottery-info">
+                    <h3>Spring Vase</h3>
+                    <div class="arrow-icon">→</div>
+                </div>
+            </div>
+
+            <div class="pottery-card" data-index="2">
+                <div class="pottery-image">
+                    <img src="https://images.unsplash.com/photo-1763824372117-1ff339b522e9?w=800" alt="Pond Cup Set">
+                    <div class="price-tag">$84</div>
+                    <div class="ripple-effect"></div>
+                    <div class="hover-creature creature-dragonfly"></div>
+                </div>
+                <div class="pottery-info">
+                    <h3>Pond Cup Set</h3>
+                    <div class="arrow-icon">→</div>
+                </div>
+            </div>
+
+            <div class="pottery-card" data-index="3">
+                <div class="pottery-image">
+                    <img src="https://images.unsplash.com/photo-1760764541302-e3955fbc6b2b?w=800" alt="Lily Collection">
+                    <div class="price-tag">$96</div>
+                    <div class="ripple-effect"></div>
+                    <div class="hover-creature creature-frog"></div>
+                </div>
+                <div class="pottery-info">
+                    <h3>Lily Collection</h3>
+                    <div class="arrow-icon">→</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="background-accent"></div>
+
+        <!-- Creatures -->
+        <div class="goldfish" style="left: 5%; top: 15%;" data-delay="0.5" data-direction="1"></div>
+        <div class="goldfish flip" style="left: 85%; top: 25%;" data-delay="1" data-direction="-1"></div>
+        <div class="dragonfly" style="left: 92%; top: 10%;" data-delay="0.8"></div>
+        <div class="dragonfly" style="left: 50%; top: 5%;" data-delay="1.5"></div>
+        <div class="frog" style="left: 8%; top: 80%;" data-delay="1.2"></div>
+        <div class="lily-pad" style="left: 3%; top: 75%; width: 70px; height: 70px;" data-delay="0.3"></div>
+        <div class="water-ripple" style="left: 90%; top: 85%;" data-delay="2"></div>
+        <div class="pottery-vase vase-type-1" style="left: 2%; top: 20%;" data-delay="0.6"></div>
+        <div class="pottery-vase vase-type-2" style="left: 95%; top: 50%;" data-delay="1.1"></div>
+        <div class="pottery-vase vase-type-3" style="left: 48%; top: 90%;" data-delay="1.7"></div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story-section" id="story">
+        <div class="story-content">
+            <div class="story-text">
+                <div class="section-accent">
+                    <div class="accent-line"></div>
+                    <span class="accent-text">Our Story</span>
+                </div>
+                <h2 class="story-title">
+                    Where Water<br>Meets Clay
+                </h2>
+                <div class="story-body">
+                    <p>
+                        Every piece begins with the gentle rhythm of spring waters — the way lily pads float,
+                        how ripples expand across still surfaces, the organic curves of pond life.
+                    </p>
+                    <p>
+                        We craft each vessel to capture that same tranquil energy, bringing the calm of nature's
+                        edges into your daily rituals.
+                    </p>
+                </div>
+                <div class="story-cta">
+                    <span>Read More</span>
+                    <div class="cta-arrow">→</div>
+                </div>
+            </div>
+
+            <div class="story-images">
+                <div class="story-image" data-index="0">
+                    <img src="https://images.unsplash.com/photo-1649218684106-3eaa8ee7e7e0?w=600" alt="Pink water lily">
+                </div>
+                <div class="story-image offset-1" data-index="1">
+                    <img src="https://images.unsplash.com/photo-1552646786-3ace5bb903d3?w=600" alt="Spring plants">
+                </div>
+                <div class="story-image offset-2" data-index="2">
+                    <img src="https://images.unsplash.com/photo-1564242183707-5e15698da977?w=600" alt="Green leaves">
+                </div>
+                <div class="story-image offset-3" data-index="3">
+                    <img src="https://images.unsplash.com/photo-1720625922276-247d1197aaea?w=600" alt="White water lily">
+                </div>
+            </div>
+        </div>
+
+        <div class="background-blob blob-1"></div>
+        <div class="background-blob blob-2"></div>
+
+        <!-- Creatures -->
+        <div class="dragonfly" style="left: 5%; top: 10%;" data-delay="0.5"></div>
+        <div class="dragonfly" style="left: 90%; top: 15%;" data-delay="1.2"></div>
+        <div class="dragonfly" style="left: 45%; top: 8%;" data-delay="1.8"></div>
+        <div class="goldfish" style="left: 10%; top: 50%;" data-delay="0.8" data-direction="1"></div>
+        <div class="goldfish flip" style="left: 85%; top: 60%;" data-delay="1.4" data-direction="-1"></div>
+        <div class="goldfish" style="left: 50%; top: 75%;" data-delay="2" data-direction="1"></div>
+        <div class="frog" style="left: 12%; top: 85%;" data-delay="1"></div>
+        <div class="frog" style="left: 88%; top: 90%;" data-delay="1.6"></div>
+        <div class="lily-pad" style="left: 7%; top: 82%; width: 60px; height: 60px;" data-delay="0.4"></div>
+        <div class="lily-pad" style="left: 92%; top: 88%; width: 50px; height: 50px;" data-delay="0.7"></div>
+        <div class="pottery-vase vase-type-2" style="left: 3%; top: 35%;" data-delay="0.9"></div>
+        <div class="pottery-vase vase-type-1" style="left: 93%; top: 45%;" data-delay="1.5"></div>
+        <div class="pottery-vase vase-type-3" style="left: 48%; top: 93%;" data-delay="2.2"></div>
+    </section>
+
+    <!-- Shop CTA Section -->
+    <section class="shop-cta" id="shop">
+        <div class="cta-background">
+            <div class="cta-animated-water"></div>
+        </div>
+
+        <div class="cta-content">
+            <h2 class="cta-title">
+                Bring Spring<br>Into Your<br>Home
+            </h2>
+
+            <div class="cta-buttons">
+                <button class="btn-cta-primary">Shop All Pottery</button>
+                <button class="btn-cta-secondary">Custom Orders</button>
+            </div>
+
+            <div class="footer-info">
+                <div class="info-item">
+                    <div class="info-label">Location</div>
+                    <div class="info-value">Portland, OR</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Contact</div>
+                    <div class="info-value">hello@pondlife.co</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Follow</div>
+                    <div class="info-value">@pondlifepottery</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-decorative-blob"></div>
+
+        <!-- Creatures -->
+        <div class="lily-pad" style="left: 15%; top: 30%; width: 90px; height: 90px;" data-delay="0.2"></div>
+        <div class="lily-pad" style="left: 70%; top: 20%; width: 100px; height: 100px;" data-delay="0.5"></div>
+        <div class="lily-pad" style="left: 40%; top: 50%; width: 80px; height: 80px;" data-delay="0.8"></div>
+        <div class="frog" style="left: 17%; top: 27%;" data-delay="0.9"></div>
+        <div class="frog" style="left: 72%; top: 17%;" data-delay="1.3"></div>
+        <div class="goldfish" style="left: 25%; top: 45%;" data-delay="0.6" data-direction="1"></div>
+        <div class="goldfish flip" style="left: 60%; top: 35%;" data-delay="1.1" data-direction="-1"></div>
+        <div class="goldfish" style="left: 85%; top: 55%;" data-delay="1.6" data-direction="1"></div>
+        <div class="dragonfly" style="left: 8%; top: 15%;" data-delay="0.7"></div>
+        <div class="dragonfly" style="left: 55%; top: 10%;" data-delay="1.4"></div>
+        <div class="dragonfly" style="left: 90%; top: 25%;" data-delay="2"></div>
+        <div class="water-ripple" style="left: 30%; top: 60%;" data-delay="1.5"></div>
+        <div class="water-ripple" style="left: 75%; top: 70%;" data-delay="3"></div>
+        <div class="pottery-vase vase-type-3" style="left: 5%; top: 40%;" data-delay="1"></div>
+        <div class="pottery-vase vase-type-1" style="left: 43%; top: 15%;" data-delay="1.8"></div>
+        <div class="pottery-vase vase-type-2" style="left: 92%; top: 50%;" data-delay="2.3"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
